@@ -2,7 +2,7 @@
 
 **Effective Date: 01/11/2026**
 
-**Last Updated: 11/11/2026**
+**Last Updated: 05/12/2026**
 
 ## 1. Who We Are
 
@@ -10,7 +10,7 @@ iVentPad ("we", "us", "our") is a social event planning application (app) that h
 
 **Data Controller:** iVentPad
 
-**Contact:** iventpad@gmail.com
+**Contact:** support@iventpad.com
 
 **Website:** https://github.com/Kate-Dodvick/iventpad-legal
 
@@ -167,7 +167,7 @@ We use administrative, technical, and physical security measures to protect your
 - Only authorised personnel, currently: [the founder](https://www.linkedin.com/in/dodovickkats) can access the database
 
 No method of transmission over the internet or method of electronic storage is 100% secure. While we strive to use commercially acceptable means to protect your personal information, we cannot guarantee its absolute security.
-If you discover a vulnerability, please report it to iventpad@gmail.com.
+If you discover a vulnerability, please report it to security@iventpad.com.
 
 ## 12. Third-Party Links and Services
 *   **Firebase Analytics & Crashlytics (Google)**: Used to understand app usage, monitor crashes, and improve performance. Data collected may include app interactions, device information, and crash logs. [Firebase Privacy Policy](https://firebase.google.com/support/privacy)
@@ -184,7 +184,7 @@ You are advised to review this Privacy Policy periodically for any changes. Cont
 
 For any privacy-related questions, requests, or complaints:
 
-**Email:** iventpad@gmail.com
+**Email:** privacy@iventpad.com
 
 **Postal address:** Kampala, Uganda.
 
