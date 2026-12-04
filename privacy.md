@@ -114,7 +114,7 @@ Depending on your location, you may have the following rights:
 - **Withdraw consent** — stop using the app at any time
 - **Complain** — contact your local data protection authority
 
-To exercise these rights outside of the in-app settings, please contact us at iventpad@gmail.com.
+To exercise these rights outside of the in-app settings, please contact us at privacy@iventpad.com.
 
 ## 9. Account Deletion
 You can request deletion of your entire account, or of specific data only, at any time.
