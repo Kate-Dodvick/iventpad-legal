@@ -2,7 +2,7 @@
 
 **Effective Date: 01/11/2026**
 
-**Last Updated: 11/11/2026**
+**Last Updated: 05/12/2026**
 
 ## 1. Acceptance
 
@@ -60,4 +60,4 @@ You are advised to review these Terms of Service periodically for any changes. C
 
 ## 9. Contact
 
-**Email:** iventpad@gmail.com
+**Email:** support@iventpad.com
